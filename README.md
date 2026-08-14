@@ -22,7 +22,7 @@
 
 ---
 
-## 📌 Project Overview
+📌 Project Overview
 
 This project focuses on setting up a **virtual cybersecurity and penetration-testing laboratory** using VirtualBox and Kali Linux.
 
@@ -33,7 +33,7 @@ The lab is configured on a private virtual network so that additional machines c
 ---
 
 
-## 🎯 Objectives
+🎯 Objectives
 
 The main objectives of this project are to:
 
@@ -67,7 +67,7 @@ It can be used for activities such as:
 
 ---
 
-## 🏗️ Lab Architecture
+🏗️ Lab Architecture
 
 ![](1-screenshot-title-image.png)
 
@@ -191,7 +191,7 @@ If a future exercise changes or damages the VM configuration, the machine can be
 
 ---
 
-# 🔎 Lab Verification
+🔎 Lab Verification
 
 | ✅ Test                        | 🧾 Command                      | 🎯 Expected Result              |
 | ----------------------------- | ------------------------------- | ------------------------------- |
@@ -217,7 +217,7 @@ DNS:
 
 ---
 
-# 🐞 Problems Encountered & Solutions
+🐞 Problems Encountered & Solutions
 
 Documenting problems is an important part of the project.
 
@@ -254,8 +254,7 @@ After enabling virtualization, the VM started successfully.
 
 
 ---
-
-# 💡 What I Learned
+💡 What I Learned
 
 Through this project, I learned how to create and configure a virtual environment for cybersecurity practice.
 
@@ -289,29 +288,39 @@ I learned that documenting commands, configuration, screenshots, problems, and s
 
 ---
 
-# 🔐 Security & Ethical Use
+🔐 Security & Ethical Use
 
 This laboratory is intended strictly for education purposes only.
 
 ---
 
-# 🔗 Tools & Resources
+🔗 Tools & Resources
 
 - **7-Zip:** [https://7-zip.org/download.html](https://7-zip.org/download.html)
 - **VirtualBox:** [https://virtualbox.org/wiki/Downloads](https://virtualbox.org/wiki/Downloads)
 - **Kali Linux:** [https://kali.org/get-kali](https://kali.org/get-kali)
 
+These resources should be obtained from their official websites to ensure that the software is downloaded from trusted sources.
+
 ---
 
-# 👤 Author
+👤 Author
 
 **Sheikh Rasel Mehedi**\
 Cybersecurity Professional B082
 
 LinkedIn: [https://www.linkedin.com/in/obfsec-rasel/](https://www.linkedin.com/in/obfsec-rasel/)
 
+
+Instructor/ Mentor: Waqas Karim
+
+Instructor LinkedIn Profile: https://linkedin.com/in/waqaskarim/
+
+Internship Firm: Network Walks
+
+Internship Duration: 1 Month
 ---
 
-## 📌 Project Information
+📌 Project Information
 
 **Program Name:** Cybersecurity at Networkwalks | **Week:** 01 | **Project:** Cybersecurity & Pentesting Lab Setup | **Repository:** GitHub
